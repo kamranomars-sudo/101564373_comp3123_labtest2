@@ -1,16 +1,45 @@
-# React + Vite
+﻿# SkyCast Weather Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Student: Kamran Omar
+Student ID: 101564373
+Course: COMP3123 Lab Test 2
 
-Currently, two official plugins are available:
+## Description
+A responsive React weather dashboard using live OpenWeatherMap data.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- City search and recent searches
+- Celsius and Fahrenheit selection
+- Dynamic weather icons
+- Temperature, humidity, wind and pressure
+- Visibility, cloud coverage, sunrise and sunset
+- Loading and error handling
+- RxJS observables, React hooks and props
 
-## React Compiler
+## Technologies
+React, Vite, Axios, RxJS, Lucide React and CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Setup
+1. Run npm install.
+2. Create .env.local with VITE_WEATHER_API_KEY.
+3. Run npm run dev.
 
-## Expanding the ESLint configuration
+## API
+OpenWeatherMap Current Weather API.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live Application
+https://kamran-skycast-weather.vercel.app/
+
+## Screenshots
+
+### Screenshot 2026-12-03 165458
+![Screenshot 2026-12-03 165458](screenshots/Screenshot 2026-12-03 165458.png)
+
+### Screenshot 2026-12-03 170033
+![Screenshot 2026-12-03 170033](screenshots/Screenshot 2026-12-03 170033.png)
+
+### Screenshot 2026-12-03 173858
+![Screenshot 2026-12-03 173858](screenshots/Screenshot 2026-12-03 173858.png)
+
+### Screenshot 2026-12-03 182451
+![Screenshot 2026-12-03 182451](screenshots/Screenshot 2026-12-03 182451.png)
